@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-04T11:31:55+00:00",
+    "generated_at_utc": "2026-12-05T04:20:36+00:00",
     "fund_count": 2,
     "latest_as_of": "2026-12-03",
-    "snapshot_count": 170,
+    "snapshot_count": 171,
     "schedule": "Weekdays after the US market close; provider business dates are retained verbatim.",
     "methodology": "Official provider rows are normalized without issuer-name matching. Implied mark equals market value divided by par/shares only when both fields are positive and the ratio is plausible.",
     "source_status": [
@@ -12,16 +12,16 @@
         "status": "refreshed",
         "as_of": "2026-12-03",
         "records": 634,
-        "checked_at_utc": "2026-12-04T11:31:55+00:00",
+        "checked_at_utc": "2026-12-05T04:20:36+00:00",
         "source_url": "https://www.ssga.com/us/en/individual/etfs/state-street-blackstone-senior-loan-etf-srln",
         "message": "Official daily holdings refreshed and archived."
       },
       {
         "ticker": "BKLN",
         "status": "refreshed",
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "records": 164,
-        "checked_at_utc": "2026-12-04T11:31:55+00:00",
+        "checked_at_utc": "2026-12-05T04:20:36+00:00",
         "source_url": "https://www.invesco.com/us/en/financial-products/etfs/invesco-senior-loan-etf.html",
         "message": "Official daily holdings refreshed and archived."
       }
@@ -32,14 +32,14 @@
     {
       "ticker": "BKLN",
       "name": "Invesco Senior Loan ETF",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "source_page_url": "https://www.invesco.com/us/en/financial-products/etfs/invesco-senior-loan-etf.html",
       "source_data_url": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138G508/holdings/fund?idType=cusip&productType=ETF",
       "row_count": 164,
       "marked_row_count": 162,
-      "total_market_value": 5578335727.66,
-      "total_weight_pct": 100.000002,
-      "median_implied_mark": 99.7295,
+      "total_market_value": 5659139572.91,
+      "total_weight_pct": 100.000001,
+      "median_implied_mark": 99.7021,
       "holdings": [
         {
           "ticker": "IUGXX",
@@ -52,9 +52,9 @@
           "maturity_date": null,
           "next_call_date": null,
           "rating": "NR/NR",
-          "par_or_shares": 261205786.96,
-          "market_value": 261205786.96,
-          "weight_pct": 4.683459,
+          "par_or_shares": 328301826.89,
+          "market_value": 328301826.89,
+          "weight_pct": 5.802824,
           "currency": "USD",
           "implied_mark": 100.0
         },
@@ -67,13 +67,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 5.99451,
           "maturity_date": "2033-04-07",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B+/B1",
-          "par_or_shares": 103514915.28,
-          "market_value": 102526347.84,
-          "weight_pct": 1.862045,
+          "par_or_shares": 105514915.28,
+          "market_value": 104386433.26,
+          "weight_pct": 1.868637,
           "currency": "USD",
-          "implied_mark": 99.045
+          "implied_mark": 98.9305
         },
         {
           "ticker": "SKYD",
@@ -84,13 +84,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.78101,
           "maturity_date": "2033-09-30",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BBB-/Ba1",
           "par_or_shares": 96564304.36,
-          "market_value": 94922711.19,
-          "weight_pct": 1.716715,
+          "market_value": 94862358.5,
+          "weight_pct": 1.691401,
           "currency": "USD",
-          "implied_mark": 98.3
+          "implied_mark": 98.2375
         },
         {
           "ticker": "ULTI",
@@ -104,10 +104,10 @@
           "next_call_date": "2024-10-28",
           "rating": "B-/B2",
           "par_or_shares": 93048252.4353,
-          "market_value": 90686687.79,
-          "weight_pct": 1.635606,
+          "market_value": 90707158.41,
+          "weight_pct": 1.612891,
           "currency": "USD",
-          "implied_mark": 97.462
+          "implied_mark": 97.484
         },
         {
           "ticker": "EA",
@@ -118,13 +118,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.56594,
           "maturity_date": "2033-08-04",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB/Ba3",
           "par_or_shares": 89893226.06,
-          "market_value": 90051887.61,
-          "weight_pct": 1.619583,
+          "market_value": 90056831.73,
+          "weight_pct": 1.596677,
           "currency": "USD",
-          "implied_mark": 100.1765
+          "implied_mark": 100.182
         },
         {
           "ticker": "ALIANT",
@@ -135,13 +135,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.59961,
           "maturity_date": "2031-09-19",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B+/B2",
           "par_or_shares": 82580139.45,
-          "market_value": 82489301.3,
-          "weight_pct": 1.479548,
+          "market_value": 82497559.31,
+          "weight_pct": 1.458826,
           "currency": "USD",
-          "implied_mark": 99.89
+          "implied_mark": 99.9
         },
         {
           "ticker": "EOCGRO",
@@ -152,13 +152,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.31688,
           "maturity_date": "2033-05-06",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B-/B2",
           "par_or_shares": 82651814.77,
-          "market_value": 81424022.06,
-          "weight_pct": 1.46667,
+          "market_value": 81431873.98,
+          "weight_pct": 1.446151,
           "currency": "USD",
-          "implied_mark": 98.5145
+          "implied_mark": 98.524
         },
         {
           "ticker": "SEDGEW",
@@ -172,10 +172,10 @@
           "next_call_date": "2024-07-31",
           "rating": "B+/WR",
           "par_or_shares": 81375051.1125,
-          "market_value": 81304661.69,
-          "weight_pct": 1.458349,
+          "market_value": 81292862.31,
+          "weight_pct": 1.437594,
           "currency": "USD",
-          "implied_mark": 99.9135
+          "implied_mark": 99.899
         },
         {
           "ticker": "DAY",
@@ -186,13 +186,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.06202,
           "maturity_date": "2033-02-04",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B-/B3",
           "par_or_shares": 83252220.19,
-          "market_value": 80333397.35,
-          "weight_pct": 1.450043,
+          "market_value": 80295517.59,
+          "weight_pct": 1.428941,
           "currency": "USD",
-          "implied_mark": 96.494
+          "implied_mark": 96.4485
         },
         {
           "ticker": "PERCOR",
@@ -203,13 +203,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.91202,
           "maturity_date": "2028-02-01",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "CCC+/Caa1",
           "par_or_shares": 84828762.9433,
-          "market_value": 79235578.46,
-          "weight_pct": 1.432283,
+          "market_value": 79232185.31,
+          "weight_pct": 1.412077,
           "currency": "USD",
-          "implied_mark": 93.4065
+          "implied_mark": 93.4025
         },
         {
           "ticker": "ATHENA",
@@ -223,10 +223,10 @@
           "next_call_date": "2026-07-25",
           "rating": "B/B2",
           "par_or_shares": 79553987.18,
-          "market_value": 79487957.37,
-          "weight_pct": 1.425814,
+          "market_value": 79419143.17,
+          "weight_pct": 1.404526,
           "currency": "USD",
-          "implied_mark": 99.917
+          "implied_mark": 99.8305
         },
         {
           "ticker": "PFPT",
@@ -237,47 +237,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 8.57457,
           "maturity_date": "2030-08-31",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B1",
           "par_or_shares": 75199011.91,
-          "market_value": 75419721.01,
-          "weight_pct": 1.36847,
+          "market_value": 75512215.79,
+          "weight_pct": 1.350848,
           "currency": "USD",
-          "implied_mark": 100.2935
-        },
-        {
-          "ticker": "MCFE",
-          "name": "McAfee Corp",
-          "identifier": null,
-          "figi": null,
-          "cusip": "57906HAF4",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 7.09961,
-          "maturity_date": "2029-03-01",
-          "next_call_date": "2027-01-01",
-          "rating": "B-/B1",
-          "par_or_shares": 75579349.9603,
-          "market_value": 70936510.49,
-          "weight_pct": 1.272444,
-          "currency": "USD",
-          "implied_mark": 93.857
-        },
-        {
-          "ticker": "BASSPR",
-          "name": "Great Outdoors Group LLC",
-          "identifier": null,
-          "figi": null,
-          "cusip": "07014QAP6",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 7.34961,
-          "maturity_date": "2032-01-23",
-          "next_call_date": "2027-01-01",
-          "rating": "BB-/B1",
-          "par_or_shares": 70524779.6668,
-          "market_value": 70833325.58,
-          "weight_pct": 1.2706,
-          "currency": "USD",
-          "implied_mark": 100.4375
+          "implied_mark": 100.4165
         },
         {
           "ticker": "AMWINS",
@@ -288,30 +254,30 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.09961,
           "maturity_date": "2032-01-30",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B+/B1",
-          "par_or_shares": 70026107.9904,
-          "market_value": 69875551.86,
-          "weight_pct": 1.253244,
+          "par_or_shares": 74896215.9404,
+          "market_value": 74786118.51,
+          "weight_pct": 1.322325,
           "currency": "USD",
-          "implied_mark": 99.785
+          "implied_mark": 99.853
         },
         {
-          "ticker": "TKO",
-          "name": "TKO Worldwide Holdings LLC",
+          "ticker": "MCFE",
+          "name": "McAfee Corp",
           "identifier": null,
           "figi": null,
-          "cusip": "90266UAM5",
+          "cusip": "57906HAF4",
           "security_type": "Floating Rate Note",
-          "coupon_pct": 5.95967,
-          "maturity_date": "2031-11-21",
-          "next_call_date": "2027-01-01",
-          "rating": "BB/Ba1",
-          "par_or_shares": 69422070.47,
-          "market_value": 69510236.5,
-          "weight_pct": 1.247311,
+          "coupon_pct": 7.09961,
+          "maturity_date": "2029-03-01",
+          "next_call_date": "2027-01-02",
+          "rating": "B-/B1",
+          "par_or_shares": 75579349.9603,
+          "market_value": 71152667.43,
+          "weight_pct": 1.258359,
           "currency": "USD",
-          "implied_mark": 100.127
+          "implied_mark": 94.143
         },
         {
           "ticker": "CITSEC",
@@ -322,13 +288,47 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.07457,
           "maturity_date": "2033-10-31",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BBB-/Baa3",
-          "par_or_shares": 68053863.1,
-          "market_value": 68225699.1,
-          "weight_pct": 1.237448,
+          "par_or_shares": 70103863.1,
+          "market_value": 70274215.49,
+          "weight_pct": 1.25618,
           "currency": "USD",
-          "implied_mark": 100.2525
+          "implied_mark": 100.243
+        },
+        {
+          "ticker": "BASSPR",
+          "name": "Great Outdoors Group LLC",
+          "identifier": null,
+          "figi": null,
+          "cusip": "07014QAP6",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 7.34961,
+          "maturity_date": "2032-01-23",
+          "next_call_date": "2027-01-02",
+          "rating": "BB-/B1",
+          "par_or_shares": 70524779.6668,
+          "market_value": 70806878.79,
+          "weight_pct": 1.252256,
+          "currency": "USD",
+          "implied_mark": 100.4
+        },
+        {
+          "ticker": "TKO",
+          "name": "TKO Worldwide Holdings LLC",
+          "identifier": null,
+          "figi": null,
+          "cusip": "90266UAM5",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 5.95967,
+          "maturity_date": "2031-11-21",
+          "next_call_date": "2027-01-02",
+          "rating": "BB/Ba1",
+          "par_or_shares": 69422070.47,
+          "market_value": 69527592.02,
+          "weight_pct": 1.230011,
+          "currency": "USD",
+          "implied_mark": 100.152
         },
         {
           "ticker": "BELRON",
@@ -339,11 +339,11 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.06688,
           "maturity_date": "2031-10-16",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB-/Ba3",
           "par_or_shares": 66125037.94,
           "market_value": 66207694.24,
-          "weight_pct": 1.191469,
+          "weight_pct": 1.174645,
           "currency": "USD",
           "implied_mark": 100.125
         },
@@ -356,13 +356,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.09961,
           "maturity_date": "2033-09-22",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB-/Ba3",
           "par_or_shares": 65169363.14,
-          "market_value": 65047496.43,
-          "weight_pct": 1.166695,
+          "market_value": 65039024.41,
+          "weight_pct": 1.15009,
           "currency": "USD",
-          "implied_mark": 99.813
+          "implied_mark": 99.8
         },
         {
           "ticker": "ENSHLT",
@@ -373,13 +373,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.06202,
           "maturity_date": "2033-01-31",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B2",
           "par_or_shares": 64308750.0,
-          "market_value": 64496210.01,
-          "weight_pct": 1.164312,
+          "market_value": 64509714.84,
+          "weight_pct": 1.148149,
           "currency": "USD",
-          "implied_mark": 100.2915
+          "implied_mark": 100.3125
         },
         {
           "ticker": "BROPAR",
@@ -393,10 +393,10 @@
           "next_call_date": "2024-12-16",
           "rating": "B/WR",
           "par_or_shares": 65400235.5793,
-          "market_value": 64580116.63,
-          "weight_pct": 1.158353,
+          "market_value": 64547416.51,
+          "weight_pct": 1.141447,
           "currency": "USD",
-          "implied_mark": 98.746
+          "implied_mark": 98.696
         },
         {
           "ticker": "BMC",
@@ -407,13 +407,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.97293,
           "maturity_date": "2031-07-30",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B2",
           "par_or_shares": 65801229.9745,
-          "market_value": 63107327.62,
-          "weight_pct": 1.131911,
+          "market_value": 63086929.24,
+          "weight_pct": 1.115591,
           "currency": "USD",
-          "implied_mark": 95.906
+          "implied_mark": 95.875
         },
         {
           "ticker": "FOCS",
@@ -427,61 +427,10 @@
           "next_call_date": "2025-11-24",
           "rating": "B/WR",
           "par_or_shares": 62665478.8132,
-          "market_value": 61877460.41,
-          "weight_pct": 1.109841,
+          "market_value": 61862420.71,
+          "weight_pct": 1.093924,
           "currency": "USD",
-          "implied_mark": 98.7425
-        },
-        {
-          "ticker": "CULLHO",
-          "name": "AI Aqua Merger Sub Inc",
-          "identifier": null,
-          "figi": null,
-          "cusip": "00132UAS3",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 6.56594,
-          "maturity_date": "2033-06-25",
-          "next_call_date": "2027-01-01",
-          "rating": "B/B2",
-          "par_or_shares": 60441393.52,
-          "market_value": 60629668.46,
-          "weight_pct": 1.09318,
-          "currency": "USD",
-          "implied_mark": 100.3115
-        },
-        {
-          "ticker": "WHTCAP",
-          "name": "White Cap Buyer LLC",
-          "identifier": null,
-          "figi": null,
-          "cusip": "96350TAH3",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 7.34961,
-          "maturity_date": "2029-10-19",
-          "next_call_date": "2027-01-01",
-          "rating": "NR/B3",
-          "par_or_shares": 61295066.3497,
-          "market_value": 60875808.1,
-          "weight_pct": 1.091964,
-          "currency": "USD",
-          "implied_mark": 99.316
-        },
-        {
-          "ticker": "THYELE",
-          "name": "TK Elevator US Newco Inc",
-          "identifier": null,
-          "figi": null,
-          "cusip": "D9000BAJ1",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 6.7043,
-          "maturity_date": "2030-04-30",
-          "next_call_date": "2027-01-01",
-          "rating": "B/B1",
-          "par_or_shares": 58839891.9,
-          "market_value": 59080547.06,
-          "weight_pct": 1.088343,
-          "currency": "USD",
-          "implied_mark": 100.409
+          "implied_mark": 98.7185
         },
         {
           "ticker": "HURVTR",
@@ -492,13 +441,64 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.5279,
           "maturity_date": "2030-03-18",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB/Ba2",
-          "par_or_shares": 60096646.0663,
-          "market_value": 60013712.69,
-          "weight_pct": 1.077094,
+          "par_or_shares": 61196646.0663,
+          "market_value": 61105769.05,
+          "weight_pct": 1.081219,
           "currency": "USD",
-          "implied_mark": 99.862
+          "implied_mark": 99.8515
+        },
+        {
+          "ticker": "CULLHO",
+          "name": "AI Aqua Merger Sub Inc",
+          "identifier": null,
+          "figi": null,
+          "cusip": "00132UAS3",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 6.56594,
+          "maturity_date": "2033-06-25",
+          "next_call_date": "2027-01-02",
+          "rating": "B/B2",
+          "par_or_shares": 60441393.52,
+          "market_value": 60632388.32,
+          "weight_pct": 1.077814,
+          "currency": "USD",
+          "implied_mark": 100.316
+        },
+        {
+          "ticker": "WHTCAP",
+          "name": "White Cap Buyer LLC",
+          "identifier": null,
+          "figi": null,
+          "cusip": "96350TAH3",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 7.34961,
+          "maturity_date": "2029-10-19",
+          "next_call_date": "2027-01-02",
+          "rating": "NR/B3",
+          "par_or_shares": 61295066.3497,
+          "market_value": 60873662.77,
+          "weight_pct": 1.076557,
+          "currency": "USD",
+          "implied_mark": 99.3125
+        },
+        {
+          "ticker": "THYELE",
+          "name": "TK Elevator US Newco Inc",
+          "identifier": null,
+          "figi": null,
+          "cusip": "D9000BAJ1",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 6.9846,
+          "maturity_date": "2030-04-30",
+          "next_call_date": "2027-01-02",
+          "rating": "B/B1",
+          "par_or_shares": 58839891.9,
+          "market_value": 59080547.06,
+          "weight_pct": 1.073004,
+          "currency": "USD",
+          "implied_mark": 100.409
         },
         {
           "ticker": "SSNC",
@@ -509,13 +509,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.09961,
           "maturity_date": "2031-05-09",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB+/Ba1",
           "par_or_shares": 59842530.3151,
-          "market_value": 59908656.31,
-          "weight_pct": 1.074403,
+          "market_value": 59913443.71,
+          "weight_pct": 1.059294,
           "currency": "USD",
-          "implied_mark": 100.1105
+          "implied_mark": 100.1185
         },
         {
           "ticker": "PRXL",
@@ -526,13 +526,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.59961,
           "maturity_date": "2031-12-09",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B+/B2",
           "par_or_shares": 58635901.82,
-          "market_value": 58861650.04,
-          "weight_pct": 1.055791,
+          "market_value": 58855786.45,
+          "weight_pct": 1.040812,
           "currency": "USD",
-          "implied_mark": 100.385
+          "implied_mark": 100.375
         },
         {
           "ticker": "VCVHHO",
@@ -546,10 +546,10 @@
           "next_call_date": "2024-12-02",
           "rating": "B/WR",
           "par_or_shares": 60895977.4295,
-          "market_value": 58064314.48,
-          "weight_pct": 1.041298,
+          "market_value": 58094762.47,
+          "weight_pct": 1.02717,
           "currency": "USD",
-          "implied_mark": 95.35
+          "implied_mark": 95.4
         },
         {
           "ticker": "GCTI",
@@ -560,13 +560,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.34961,
           "maturity_date": "2032-01-30",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B2",
           "par_or_shares": 58714739.7725,
-          "market_value": 57656700.16,
-          "weight_pct": 1.034125,
+          "market_value": 57650535.12,
+          "weight_pct": 1.019429,
           "currency": "USD",
-          "implied_mark": 98.198
+          "implied_mark": 98.1875
         },
         {
           "ticker": "QUIKHO",
@@ -577,13 +577,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.34961,
           "maturity_date": "2032-02-10",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB/Ba3",
           "par_or_shares": 56047814.9581,
-          "market_value": 55783829.75,
-          "weight_pct": 1.000569,
+          "market_value": 55805688.4,
+          "weight_pct": 0.986852,
           "currency": "USD",
-          "implied_mark": 99.529
+          "implied_mark": 99.568
         },
         {
           "ticker": "RESPAR",
@@ -593,48 +593,14 @@
           "cusip": "75908HAC1",
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.47862,
-          "maturity_date": "2033-01-31",
-          "next_call_date": "2027-01-01",
+          "maturity_date": "2033-02-28",
+          "next_call_date": "2027-01-02",
           "rating": "B/B2",
           "par_or_shares": 56000000.0,
-          "market_value": 55253240.0,
-          "weight_pct": 0.993037,
+          "market_value": 55221320.0,
+          "weight_pct": 0.978481,
           "currency": "USD",
-          "implied_mark": 98.6665
-        },
-        {
-          "ticker": "CPIHLB",
-          "name": "CPI Holdco B LLC",
-          "identifier": null,
-          "figi": null,
-          "cusip": "1261MAAE0",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 6.09961,
-          "maturity_date": "2031-05-17",
-          "next_call_date": "2027-01-01",
-          "rating": "BB-/Ba3",
-          "par_or_shares": 55099408.9803,
-          "market_value": 55143213.01,
-          "weight_pct": 0.989054,
-          "currency": "USD",
-          "implied_mark": 100.0795
-        },
-        {
-          "ticker": "PROLAM",
-          "name": "Proampac PG Borrower LLC",
-          "identifier": null,
-          "figi": null,
-          "cusip": "74274NAM5",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 8.2487,
-          "maturity_date": "2033-03-07",
-          "next_call_date": "2027-01-01",
-          "rating": "B-/B3",
-          "par_or_shares": 54694165.68,
-          "market_value": 54674475.78,
-          "weight_pct": 0.985762,
-          "currency": "USD",
-          "implied_mark": 99.964
+          "implied_mark": 98.6095
         },
         {
           "ticker": "CHAGRO",
@@ -645,13 +611,47 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.84961,
           "maturity_date": "2032-09-08",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B3",
-          "par_or_shares": 54924534.8001,
-          "market_value": 54869061.02,
-          "weight_pct": 0.984162,
+          "par_or_shares": 55424534.8001,
+          "market_value": 55323385.02,
+          "weight_pct": 0.978319,
           "currency": "USD",
-          "implied_mark": 99.899
+          "implied_mark": 99.8175
+        },
+        {
+          "ticker": "CPIHLB",
+          "name": "CPI Holdco B LLC",
+          "identifier": null,
+          "figi": null,
+          "cusip": "1261MAAE0",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 6.09961,
+          "maturity_date": "2031-05-17",
+          "next_call_date": "2027-01-02",
+          "rating": "BB-/Ba3",
+          "par_or_shares": 55099408.9803,
+          "market_value": 55147896.46,
+          "weight_pct": 0.975188,
+          "currency": "USD",
+          "implied_mark": 100.088
+        },
+        {
+          "ticker": "PROLAM",
+          "name": "Proampac PG Borrower LLC",
+          "identifier": null,
+          "figi": null,
+          "cusip": "74274NAM5",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 8.2652,
+          "maturity_date": "2033-03-07",
+          "next_call_date": "2027-01-02",
+          "rating": "B-/B3",
+          "par_or_shares": 54694165.68,
+          "market_value": 54664904.3,
+          "weight_pct": 0.971735,
+          "currency": "USD",
+          "implied_mark": 99.9465
         },
         {
           "ticker": "FLTR",
@@ -662,11 +662,11 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 5.746,
           "maturity_date": "2030-11-30",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB+/Ba1",
           "par_or_shares": 55587484.846,
           "market_value": 54174728.92,
-          "weight_pct": 0.982821,
+          "weight_pct": 0.968956,
           "currency": "USD",
           "implied_mark": 97.4585
         },
@@ -679,13 +679,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.34961,
           "maturity_date": "2030-03-22",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB-/Ba3",
           "par_or_shares": 52468071.8037,
-          "market_value": 52558054.55,
-          "weight_pct": 0.94266,
+          "market_value": 52565400.08,
+          "weight_pct": 0.929488,
           "currency": "USD",
-          "implied_mark": 100.1715
+          "implied_mark": 100.1855
         },
         {
           "ticker": "HBGCN",
@@ -696,13 +696,30 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.30733,
           "maturity_date": "2030-06-20",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B+/Ba3",
           "par_or_shares": 51956297.2326,
-          "market_value": 52143339.91,
-          "weight_pct": 0.941893,
+          "market_value": 52147756.18,
+          "weight_pct": 0.92868,
           "currency": "USD",
-          "implied_mark": 100.36
+          "implied_mark": 100.3685
+        },
+        {
+          "ticker": "ATLAVI",
+          "name": "Apple Bidco LLC",
+          "identifier": null,
+          "figi": null,
+          "cusip": "48254EAG6",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 6.59961,
+          "maturity_date": "2031-09-23",
+          "next_call_date": null,
+          "rating": "B/B2",
+          "par_or_shares": 51806003.5889,
+          "market_value": 52026956.2,
+          "weight_pct": 0.919991,
+          "currency": "USD",
+          "implied_mark": 100.4265
         },
         {
           "ticker": "SOUVET",
@@ -713,13 +730,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.533,
           "maturity_date": "2031-12-04",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B2",
           "par_or_shares": 51290028.66,
-          "market_value": 51160777.79,
-          "weight_pct": 0.929542,
+          "market_value": 51151802.03,
+          "weight_pct": 0.916285,
           "currency": "USD",
-          "implied_mark": 99.748
+          "implied_mark": 99.7305
         },
         {
           "ticker": "SEE",
@@ -730,13 +747,30 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 8.09961,
           "maturity_date": "2033-04-09",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B+/B1",
           "par_or_shares": 51588178.27,
-          "market_value": 51698576.97,
-          "weight_pct": 0.927398,
+          "market_value": 51689549.04,
+          "weight_pct": 0.914202,
           "currency": "USD",
-          "implied_mark": 100.214
+          "implied_mark": 100.1965
+        },
+        {
+          "ticker": "COLPLN",
+          "name": "Colossus Acquireco LLC",
+          "identifier": null,
+          "figi": null,
+          "cusip": "19682LAC2",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 5.62,
+          "maturity_date": "2033-01-30",
+          "next_call_date": "2027-01-02",
+          "rating": "BB+/Ba1",
+          "par_or_shares": 50880288.28,
+          "market_value": 50823302.36,
+          "weight_pct": 0.907688,
+          "currency": "USD",
+          "implied_mark": 99.888
         },
         {
           "ticker": "SLH",
@@ -747,13 +781,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 8.32363,
           "maturity_date": "2028-06-02",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "CCC+/B3",
           "par_or_shares": 54362280.0129,
-          "market_value": 50992090.46,
-          "weight_pct": 0.921675,
+          "market_value": 50665644.97,
+          "weight_pct": 0.902971,
           "currency": "USD",
-          "implied_mark": 93.8005
+          "implied_mark": 93.2
         },
         {
           "ticker": "ARGIHC",
@@ -764,13 +798,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.59961,
           "maturity_date": "2030-12-15",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B+/B2",
           "par_or_shares": 50859687.9086,
-          "market_value": 50856382.03,
-          "weight_pct": 0.912216,
+          "market_value": 50851804.66,
+          "weight_pct": 0.899288,
           "currency": "USD",
-          "implied_mark": 99.9935
+          "implied_mark": 99.9845
         },
         {
           "ticker": "GRATHO",
@@ -781,13 +815,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.84961,
           "maturity_date": "2031-06-02",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B+/B2",
           "par_or_shares": 52672014.2522,
-          "market_value": 50497186.78,
-          "weight_pct": 0.905787,
+          "market_value": 50550912.24,
+          "weight_pct": 0.893983,
           "currency": "USD",
-          "implied_mark": 95.871
+          "implied_mark": 95.973
         },
         {
           "ticker": "NUGGET",
@@ -798,13 +832,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.44961,
           "maturity_date": "2029-01-27",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B2",
           "par_or_shares": 50290762.9823,
-          "market_value": 50335773.22,
-          "weight_pct": 0.903037,
+          "market_value": 50333761.58,
+          "weight_pct": 0.890335,
           "currency": "USD",
-          "implied_mark": 100.0895
+          "implied_mark": 100.0855
         },
         {
           "ticker": "WECHOL",
@@ -818,10 +852,10 @@
           "next_call_date": "2024-11-27",
           "rating": "B+/B1",
           "par_or_shares": 49433666.9961,
-          "market_value": 49534017.34,
-          "weight_pct": 0.88829,
+          "market_value": 49536736.19,
+          "weight_pct": 0.875812,
           "currency": "USD",
-          "implied_mark": 100.203
+          "implied_mark": 100.2085
         },
         {
           "ticker": "ASCENS",
@@ -835,10 +869,27 @@
           "next_call_date": "2025-11-25",
           "rating": "B-/WR",
           "par_or_shares": 48560151.2862,
-          "market_value": 48378050.72,
-          "weight_pct": 0.867764,
+          "market_value": 48362997.07,
+          "weight_pct": 0.855277,
           "currency": "USD",
-          "implied_mark": 99.625
+          "implied_mark": 99.594
+        },
+        {
+          "ticker": "RP",
+          "name": "RealPage Inc",
+          "identifier": null,
+          "figi": null,
+          "cusip": "75605VAD4",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 7.33618,
+          "maturity_date": "2028-04-24",
+          "next_call_date": "2027-01-02",
+          "rating": "B-/B3",
+          "par_or_shares": 49366189.4894,
+          "market_value": 47679593.63,
+          "weight_pct": 0.854167,
+          "currency": "USD",
+          "implied_mark": 96.5835
         },
         {
           "ticker": "SPCHEM",
@@ -847,49 +898,32 @@
           "figi": null,
           "cusip": "N8232NAP2",
           "security_type": "Floating Rate Note",
-          "coupon_pct": 7.6369,
+          "coupon_pct": 7.6536,
           "maturity_date": "2031-07-08",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B+/B2",
           "par_or_shares": 47489969.6386,
-          "market_value": 47541971.16,
-          "weight_pct": 0.862134,
+          "market_value": 47598721.67,
+          "weight_pct": 0.851004,
           "currency": "USD",
-          "implied_mark": 100.1095
+          "implied_mark": 100.229
         },
         {
-          "ticker": "COLPLN",
-          "name": "Colossus Acquireco LLC",
+          "ticker": "QTS",
+          "name": "QTS Thunder Managing Issuer LLC",
           "identifier": null,
           "figi": null,
-          "cusip": "19682LAC2",
+          "cusip": "74746PAD0",
           "security_type": "Floating Rate Note",
-          "coupon_pct": 5.62,
-          "maturity_date": "2033-01-30",
-          "next_call_date": "2027-01-01",
-          "rating": "BB+/Ba1",
-          "par_or_shares": 47330288.28,
-          "market_value": 47271125.42,
-          "weight_pct": 0.857023,
+          "coupon_pct": 6.32403,
+          "maturity_date": "2033-07-15",
+          "next_call_date": "2027-01-02",
+          "rating": "NR/Baa3",
+          "par_or_shares": 48870000.0,
+          "market_value": 47745990.0,
+          "weight_pct": 0.847894,
           "currency": "USD",
-          "implied_mark": 99.875
-        },
-        {
-          "ticker": "OPALBD",
-          "name": "Opal US LLC",
-          "identifier": null,
-          "figi": null,
-          "cusip": "F7000QAD3",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 6.57457,
-          "maturity_date": "2032-04-28",
-          "next_call_date": "2027-01-01",
-          "rating": "B+/B1",
-          "par_or_shares": 46837989.71,
-          "market_value": 47017379.21,
-          "weight_pct": 0.854,
-          "currency": "USD",
-          "implied_mark": 100.383
+          "implied_mark": 97.7
         },
         {
           "ticker": "MORTON",
@@ -900,13 +934,30 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.8321,
           "maturity_date": "2031-07-30",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B3",
           "par_or_shares": 48213084.81,
-          "market_value": 47405515.64,
-          "weight_pct": 0.853048,
+          "market_value": 47489888.54,
+          "weight_pct": 0.84251,
           "currency": "USD",
-          "implied_mark": 98.325
+          "implied_mark": 98.5
+        },
+        {
+          "ticker": "OPALBD",
+          "name": "Opal US LLC",
+          "identifier": null,
+          "figi": null,
+          "cusip": "F7000QAD3",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 6.57457,
+          "maturity_date": "2032-04-28",
+          "next_call_date": "2027-01-02",
+          "rating": "B+/B1",
+          "par_or_shares": 46837989.71,
+          "market_value": 47024639.1,
+          "weight_pct": 0.842095,
+          "currency": "USD",
+          "implied_mark": 100.3985
         },
         {
           "ticker": "UNSEAM",
@@ -917,13 +968,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.34961,
           "maturity_date": "2032-08-20",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B3",
           "par_or_shares": 47299507.3087,
-          "market_value": 47363125.15,
-          "weight_pct": 0.849574,
+          "market_value": 47360996.67,
+          "weight_pct": 0.837576,
           "currency": "USD",
-          "implied_mark": 100.1345
+          "implied_mark": 100.13
         },
         {
           "ticker": "EGLPT",
@@ -937,44 +988,10 @@
           "next_call_date": "2024-12-17",
           "rating": "B-/WR",
           "par_or_shares": 47904501.6545,
-          "market_value": 47255156.13,
-          "weight_pct": 0.847586,
+          "market_value": 47266413.69,
+          "weight_pct": 0.835833,
           "currency": "USD",
-          "implied_mark": 98.6445
-        },
-        {
-          "ticker": "ATLAVI",
-          "name": "Apple Bidco LLC",
-          "identifier": null,
-          "figi": null,
-          "cusip": "48254EAG6",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 6.59961,
-          "maturity_date": "2031-09-23",
-          "next_call_date": null,
-          "rating": "B/B2",
-          "par_or_shares": 46915556.8089,
-          "market_value": 47108145.17,
-          "weight_pct": 0.844976,
-          "currency": "USD",
-          "implied_mark": 100.4105
-        },
-        {
-          "ticker": "RP",
-          "name": "RealPage Inc",
-          "identifier": null,
-          "figi": null,
-          "cusip": "75605VAD4",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 7.33618,
-          "maturity_date": "2028-04-24",
-          "next_call_date": "2027-01-01",
-          "rating": "B-/B3",
-          "par_or_shares": 48069363.9894,
-          "market_value": 46464327.93,
-          "weight_pct": 0.844579,
-          "currency": "USD",
-          "implied_mark": 96.661
+          "implied_mark": 98.668
         },
         {
           "ticker": "NLSN",
@@ -985,13 +1002,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 9.13656,
           "maturity_date": "2033-01-28",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B3",
           "par_or_shares": 46682153.35,
-          "market_value": 45865449.08,
-          "weight_pct": 0.834023,
+          "market_value": 45853778.54,
+          "weight_pct": 0.822099,
           "currency": "USD",
-          "implied_mark": 98.2505
+          "implied_mark": 98.2255
         },
         {
           "ticker": "HYPINS",
@@ -1000,32 +1017,15 @@
           "figi": null,
           "cusip": "G4712JBB7",
           "security_type": "Floating Rate Note",
-          "coupon_pct": 6.8869,
+          "coupon_pct": 6.9036,
           "maturity_date": "2031-02-15",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B-/B2",
           "par_or_shares": 47205132.3871,
-          "market_value": 46033264.97,
-          "weight_pct": 0.825667,
+          "market_value": 46016743.18,
+          "weight_pct": 0.813755,
           "currency": "USD",
-          "implied_mark": 97.5175
-        },
-        {
-          "ticker": "QTS",
-          "name": "QTS Thunder Managing Issuer LLC",
-          "identifier": null,
-          "figi": null,
-          "cusip": "74746PAD0",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 6.32403,
-          "maturity_date": "2033-07-15",
-          "next_call_date": "2027-01-01",
-          "rating": "NR/Baa3",
-          "par_or_shares": 46870000.0,
-          "market_value": 45815425.0,
-          "weight_pct": 0.825467,
-          "currency": "USD",
-          "implied_mark": 97.75
+          "implied_mark": 97.4825
         },
         {
           "ticker": "MITCHE",
@@ -1036,11 +1036,11 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.09961,
           "maturity_date": "2031-06-17",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B3",
           "par_or_shares": 46468921.1604,
           "market_value": 46002605.53,
-          "weight_pct": 0.825148,
+          "weight_pct": 0.813524,
           "currency": "USD",
           "implied_mark": 98.9965
         },
@@ -1053,13 +1053,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.09961,
           "maturity_date": "2030-11-06",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B-/B2",
           "par_or_shares": 51545217.6356,
-          "market_value": 45804626.74,
-          "weight_pct": 0.821624,
+          "market_value": 45773441.89,
+          "weight_pct": 0.809508,
           "currency": "USD",
-          "implied_mark": 88.863
+          "implied_mark": 88.8025
         },
         {
           "ticker": "HLT",
@@ -1073,10 +1073,10 @@
           "next_call_date": "2024-06-14",
           "rating": "BBB-/Baa1",
           "par_or_shares": 45310079.21,
-          "market_value": 45415651.69,
-          "weight_pct": 0.815243,
+          "market_value": 45419729.6,
+          "weight_pct": 0.803804,
           "currency": "USD",
-          "implied_mark": 100.233
+          "implied_mark": 100.242
         },
         {
           "ticker": "PRMB",
@@ -1087,13 +1087,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.82457,
           "maturity_date": "2031-03-30",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB/Ba3",
           "par_or_shares": 44161529.91,
-          "market_value": 44452112.78,
-          "weight_pct": 0.807541,
+          "market_value": 44456970.55,
+          "weight_pct": 0.796254,
           "currency": "USD",
-          "implied_mark": 100.658
+          "implied_mark": 100.669
         },
         {
           "ticker": "MSYLN",
@@ -1104,13 +1104,30 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.74614,
           "maturity_date": "2032-07-30",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B-/B3",
-          "par_or_shares": 45529114.26,
-          "market_value": 44023694.1,
-          "weight_pct": 0.803934,
+          "par_or_shares": 45531626.82,
+          "market_value": 44020887.44,
+          "weight_pct": 0.792567,
           "currency": "USD",
-          "implied_mark": 96.6935
+          "implied_mark": 96.682
+        },
+        {
+          "ticker": "ADVGRO",
+          "name": "Osaic Holdings Inc",
+          "identifier": null,
+          "figi": null,
+          "cusip": "68773JAJ9",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 6.57457,
+          "maturity_date": "2032-08-02",
+          "next_call_date": "2027-01-02",
+          "rating": "B/B1",
+          "par_or_shares": 44382607.2943,
+          "market_value": 44256782.61,
+          "weight_pct": 0.791886,
+          "currency": "USD",
+          "implied_mark": 99.7165
         },
         {
           "ticker": "ALERGR",
@@ -1121,13 +1138,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.7779,
           "maturity_date": "2032-05-30",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B2",
           "par_or_shares": 45210866.2,
-          "market_value": 44555308.64,
-          "weight_pct": 0.799188,
+          "market_value": 44559151.56,
+          "weight_pct": 0.787999,
           "currency": "USD",
-          "implied_mark": 98.55
+          "implied_mark": 98.5585
         },
         {
           "ticker": "INET",
@@ -1138,13 +1155,30 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 8.34961,
           "maturity_date": "2028-05-03",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B1",
           "par_or_shares": 45362577.9267,
-          "market_value": 44430150.14,
-          "weight_pct": 0.79702,
+          "market_value": 44384560.75,
+          "weight_pct": 0.785008,
           "currency": "USD",
-          "implied_mark": 97.9445
+          "implied_mark": 97.844
+        },
+        {
+          "ticker": "FLT",
+          "name": "Corpay Technologies Operating Co LLC",
+          "identifier": null,
+          "figi": null,
+          "cusip": "33903RBA6",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 5.84961,
+          "maturity_date": "2032-11-05",
+          "next_call_date": "2027-01-02",
+          "rating": "BB+/Ba1",
+          "par_or_shares": 44220989.3121,
+          "market_value": 44262557.04,
+          "weight_pct": 0.78265,
+          "currency": "USD",
+          "implied_mark": 100.094
         },
         {
           "ticker": "HDCINC",
@@ -1155,13 +1189,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.07457,
           "maturity_date": "2032-01-17",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B1",
           "par_or_shares": 43472209.7401,
-          "market_value": 43571978.46,
-          "weight_pct": 0.79195,
+          "market_value": 43591758.32,
+          "weight_pct": 0.781126,
           "currency": "USD",
-          "implied_mark": 100.2295
+          "implied_mark": 100.275
         },
         {
           "ticker": "VSBUYR",
@@ -1172,11 +1206,11 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.31202,
           "maturity_date": "2031-04-12",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B2",
           "par_or_shares": 44846166.82,
           "market_value": 43907312.32,
-          "weight_pct": 0.791655,
+          "weight_pct": 0.780487,
           "currency": "USD",
           "implied_mark": 97.9065
         },
@@ -1192,10 +1226,10 @@
           "next_call_date": null,
           "rating": "B+/B1",
           "par_or_shares": 42831062.96,
-          "market_value": 42869182.61,
-          "weight_pct": 0.773088,
+          "market_value": 42861044.7,
+          "weight_pct": 0.762039,
           "currency": "USD",
-          "implied_mark": 100.089
+          "implied_mark": 100.07
         },
         {
           "ticker": "EDR",
@@ -1206,13 +1240,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.84961,
           "maturity_date": "2032-01-27",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B+/B2",
           "par_or_shares": 42805972.35,
-          "market_value": 42912987.28,
-          "weight_pct": 0.769717,
+          "market_value": 42923688.77,
+          "weight_pct": 0.75906,
           "currency": "USD",
-          "implied_mark": 100.25
+          "implied_mark": 100.275
         },
         {
           "ticker": "ROCSOF",
@@ -1226,27 +1260,10 @@
           "next_call_date": "2025-07-16",
           "rating": "B-/WR",
           "par_or_shares": 42941530.7379,
-          "market_value": 42825373.9,
-          "weight_pct": 0.768165,
+          "market_value": 42809485.53,
+          "weight_pct": 0.757066,
           "currency": "USD",
-          "implied_mark": 99.7295
-        },
-        {
-          "ticker": "TIBX",
-          "name": "Cloud Software Group LLC",
-          "identifier": null,
-          "figi": null,
-          "cusip": "88632NBL3",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 7.32457,
-          "maturity_date": "2032-08-09",
-          "next_call_date": "2027-01-01",
-          "rating": "B/B2",
-          "par_or_shares": 44412272.83,
-          "market_value": 42228743.44,
-          "weight_pct": 0.767718,
-          "currency": "USD",
-          "implied_mark": 95.0835
+          "implied_mark": 99.6925
         },
         {
           "ticker": "APEGRP",
@@ -1257,30 +1274,30 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.55614,
           "maturity_date": "2032-02-27",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B-/B3",
           "par_or_shares": 43647890.8655,
           "market_value": 42549928.17,
-          "weight_pct": 0.767628,
+          "weight_pct": 0.756842,
           "currency": "USD",
           "implied_mark": 97.4845
         },
         {
-          "ticker": "ADVGRO",
-          "name": "Osaic Holdings Inc",
+          "ticker": "TIBX",
+          "name": "Cloud Software Group LLC",
           "identifier": null,
           "figi": null,
-          "cusip": "68773JAJ9",
+          "cusip": "88632NBL3",
           "security_type": "Floating Rate Note",
-          "coupon_pct": 6.57457,
-          "maturity_date": "2032-08-02",
-          "next_call_date": "2027-01-01",
-          "rating": "B/B1",
-          "par_or_shares": 42027483.9043,
-          "market_value": 41917161.76,
-          "weight_pct": 0.761288,
+          "coupon_pct": 7.32457,
+          "maturity_date": "2032-08-09",
+          "next_call_date": "2027-01-02",
+          "rating": "B/B2",
+          "par_or_shares": 44412272.83,
+          "market_value": 42207425.55,
+          "weight_pct": 0.756535,
           "currency": "USD",
-          "implied_mark": 99.7375
+          "implied_mark": 95.0355
         },
         {
           "ticker": "BHCCN",
@@ -1291,30 +1308,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 10.34961,
           "maturity_date": "2030-10-08",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/Caa1",
           "par_or_shares": 42320100.16,
-          "market_value": 42390563.13,
-          "weight_pct": 0.760568,
+          "market_value": 42431402.02,
+          "weight_pct": 0.750645,
           "currency": "USD",
-          "implied_mark": 100.1665
-        },
-        {
-          "ticker": "FLT",
-          "name": "Corpay Technologies Operating Co LLC",
-          "identifier": null,
-          "figi": null,
-          "cusip": "33903RBA6",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 5.84961,
-          "maturity_date": "2032-11-05",
-          "next_call_date": "2027-01-01",
-          "rating": "BB+/Ba1",
-          "par_or_shares": 42220989.3121,
-          "market_value": 42252866.16,
-          "weight_pct": 0.757831,
-          "currency": "USD",
-          "implied_mark": 100.0755
+          "implied_mark": 100.263
         },
         {
           "ticker": "VARBRA",
@@ -1325,13 +1325,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.82457,
           "maturity_date": "2031-08-26",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B2",
           "par_or_shares": 41377456.53,
-          "market_value": 41321390.08,
-          "weight_pct": 0.75024,
+          "market_value": 41286839.9,
+          "weight_pct": 0.739049,
           "currency": "USD",
-          "implied_mark": 99.8645
+          "implied_mark": 99.781
         },
         {
           "ticker": "ICECR",
@@ -1342,13 +1342,30 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.2043,
           "maturity_date": "2031-09-30",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB-/B1",
-          "par_or_shares": 40871981.81,
-          "market_value": 40728316.79,
-          "weight_pct": 0.748342,
+          "par_or_shares": 40871981.8,
+          "market_value": 40728725.5,
+          "weight_pct": 0.737789,
           "currency": "USD",
-          "implied_mark": 99.6485
+          "implied_mark": 99.6495
+        },
+        {
+          "ticker": "KASEYA",
+          "name": "Kaseya Inc",
+          "identifier": null,
+          "figi": null,
+          "cusip": "48578AAB4",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 7.31202,
+          "maturity_date": "2032-03-20",
+          "next_call_date": "2027-01-02",
+          "rating": "B-/B2",
+          "par_or_shares": 51164616.1204,
+          "market_value": 41238680.6,
+          "weight_pct": 0.735009,
+          "currency": "USD",
+          "implied_mark": 80.6
         },
         {
           "ticker": "BLCOCN",
@@ -1359,11 +1376,11 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.84961,
           "maturity_date": "2031-01-30",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B1",
           "par_or_shares": 41125800.18,
           "market_value": 41305725.56,
-          "weight_pct": 0.740949,
+          "weight_pct": 0.730528,
           "currency": "USD",
           "implied_mark": 100.4375
         },
@@ -1376,30 +1393,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.47293,
           "maturity_date": "2032-01-09",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B2",
           "par_or_shares": 41349084.2281,
-          "market_value": 41146680.46,
-          "weight_pct": 0.737987,
+          "market_value": 41097268.31,
+          "weight_pct": 0.726698,
           "currency": "USD",
-          "implied_mark": 99.5105
-        },
-        {
-          "ticker": "KASEYA",
-          "name": "Kaseya Inc",
-          "identifier": null,
-          "figi": null,
-          "cusip": "48578AAB4",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 7.31202,
-          "maturity_date": "2032-03-20",
-          "next_call_date": "2027-01-01",
-          "rating": "B-/B2",
-          "par_or_shares": 51164616.1204,
-          "market_value": 40793292.6,
-          "weight_pct": 0.737495,
-          "currency": "USD",
-          "implied_mark": 79.7295
+          "implied_mark": 99.391
         },
         {
           "ticker": "POWSOL",
@@ -1410,30 +1410,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.59961,
           "maturity_date": "2032-01-28",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB-/B2",
           "par_or_shares": 40528517.02,
           "market_value": 40579785.59,
-          "weight_pct": 0.727902,
+          "weight_pct": 0.717656,
           "currency": "USD",
           "implied_mark": 100.1265
-        },
-        {
-          "ticker": "IMPPAP",
-          "name": "BCPE Empire Holdings Inc",
-          "identifier": null,
-          "figi": null,
-          "cusip": "05550HAQ8",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 7.34961,
-          "maturity_date": "2030-12-11",
-          "next_call_date": "2027-01-01",
-          "rating": "B/B3",
-          "par_or_shares": 40377844.7755,
-          "market_value": 39116037.13,
-          "weight_pct": 0.701657,
-          "currency": "USD",
-          "implied_mark": 96.875
         },
         {
           "ticker": "UNVR",
@@ -1444,30 +1427,30 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.84961,
           "maturity_date": "2030-08-01",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B+/B1",
           "par_or_shares": 38916342.2188,
-          "market_value": 39005655.22,
-          "weight_pct": 0.699633,
+          "market_value": 39001569.01,
+          "weight_pct": 0.689702,
           "currency": "USD",
-          "implied_mark": 100.2295
+          "implied_mark": 100.219
         },
         {
-          "ticker": "TIBX",
-          "name": "Cloud Software Group LLC",
+          "ticker": "IMPPAP",
+          "name": "BCPE Empire Holdings Inc",
           "identifier": null,
           "figi": null,
-          "cusip": "88632NBK5",
+          "cusip": "05550HAQ8",
           "security_type": "Floating Rate Note",
-          "coupon_pct": 7.32457,
-          "maturity_date": "2031-03-21",
-          "next_call_date": "2027-01-01",
-          "rating": "B/B2",
-          "par_or_shares": 39703499.0198,
-          "market_value": 37895004.64,
-          "weight_pct": 0.688815,
+          "coupon_pct": 7.34961,
+          "maturity_date": "2030-12-11",
+          "next_call_date": "2027-01-02",
+          "rating": "B/B3",
+          "par_or_shares": 40377844.7755,
+          "market_value": 38914147.9,
+          "weight_pct": 0.688216,
           "currency": "USD",
-          "implied_mark": 95.445
+          "implied_mark": 96.375
         },
         {
           "ticker": "RCM",
@@ -1478,13 +1461,30 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.0069,
           "maturity_date": "2031-11-19",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B2",
           "par_or_shares": 38665518.1009,
-          "market_value": 38356773.94,
-          "weight_pct": 0.688011,
+          "market_value": 38368373.59,
+          "weight_pct": 0.678527,
           "currency": "USD",
-          "implied_mark": 99.2015
+          "implied_mark": 99.2315
+        },
+        {
+          "ticker": "TIBX",
+          "name": "Cloud Software Group LLC",
+          "identifier": null,
+          "figi": null,
+          "cusip": "88632NBK5",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 7.32457,
+          "maturity_date": "2031-03-21",
+          "next_call_date": "2027-01-02",
+          "rating": "B/B2",
+          "par_or_shares": 39703499.0198,
+          "market_value": 37668694.7,
+          "weight_pct": 0.675109,
+          "currency": "USD",
+          "implied_mark": 94.875
         },
         {
           "ticker": "CZR",
@@ -1498,10 +1498,10 @@
           "next_call_date": "2024-11-25",
           "rating": "BB-/WR",
           "par_or_shares": 41042913.2268,
-          "market_value": 38058683.01,
-          "weight_pct": 0.682639,
+          "market_value": 38118605.66,
+          "weight_pct": 0.674075,
           "currency": "USD",
-          "implied_mark": 92.729
+          "implied_mark": 92.875
         },
         {
           "ticker": "TDG",
@@ -1515,27 +1515,10 @@
           "next_call_date": "2024-06-04",
           "rating": "BB-/WR",
           "par_or_shares": 36902556.8755,
-          "market_value": 36999795.11,
-          "weight_pct": 0.66364,
+          "market_value": 37004961.47,
+          "weight_pct": 0.654375,
           "currency": "USD",
-          "implied_mark": 100.2635
-        },
-        {
-          "ticker": "QLIK",
-          "name": "Project Alpha Intermediate Holding Inc",
-          "identifier": null,
-          "figi": null,
-          "cusip": "74339DAN8",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 7.32457,
-          "maturity_date": "2030-10-28",
-          "next_call_date": "2027-01-01",
-          "rating": "B/B3",
-          "par_or_shares": 52195555.9085,
-          "market_value": 35007037.39,
-          "weight_pct": 0.640254,
-          "currency": "USD",
-          "implied_mark": 67.069
+          "implied_mark": 100.2775
         },
         {
           "ticker": "HARFRE",
@@ -1546,13 +1529,30 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.09961,
           "maturity_date": "2031-06-11",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB-/B1",
           "par_or_shares": 35598621.72,
           "market_value": 35631194.46,
-          "weight_pct": 0.639085,
+          "weight_pct": 0.630072,
           "currency": "USD",
           "implied_mark": 100.0915
+        },
+        {
+          "ticker": "QLIK",
+          "name": "Project Alpha Intermediate Holding Inc",
+          "identifier": null,
+          "figi": null,
+          "cusip": "74339DAN8",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 7.32457,
+          "maturity_date": "2030-10-28",
+          "next_call_date": "2027-01-02",
+          "rating": "B/B3",
+          "par_or_shares": 52195555.9085,
+          "market_value": 34622878.1,
+          "weight_pct": 0.624489,
+          "currency": "USD",
+          "implied_mark": 66.333
         },
         {
           "ticker": "NOVHOL",
@@ -1563,13 +1563,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.34961,
           "maturity_date": "2032-04-01",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B+/B2",
           "par_or_shares": 35262249.5996,
-          "market_value": 34612895.27,
-          "weight_pct": 0.620897,
+          "market_value": 34618184.61,
+          "weight_pct": 0.612259,
           "currency": "USD",
-          "implied_mark": 98.1585
+          "implied_mark": 98.1735
         },
         {
           "ticker": "WHABRA",
@@ -1580,13 +1580,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.70695,
           "maturity_date": "2033-07-30",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B2",
           "par_or_shares": 33076091.5,
-          "market_value": 33063522.59,
-          "weight_pct": 0.594875,
+          "market_value": 33081218.29,
+          "weight_pct": 0.586819,
           "currency": "USD",
-          "implied_mark": 99.962
+          "implied_mark": 100.0155
         },
         {
           "ticker": "CDK",
@@ -1597,13 +1597,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.32457,
           "maturity_date": "2029-07-06",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "CCC/Caa2",
           "par_or_shares": 54285752.8719,
-          "market_value": 27414305.2,
-          "weight_pct": 0.507076,
+          "market_value": 29947549.86,
+          "weight_pct": 0.544805,
           "currency": "USD",
-          "implied_mark": 50.5
+          "implied_mark": 55.1665
         },
         {
           "ticker": "BCULC",
@@ -1614,13 +1614,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 5.84961,
           "maturity_date": "2030-09-20",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BBB-/Ba1",
           "par_or_shares": 28209869.2089,
-          "market_value": 28239348.52,
-          "weight_pct": 0.506529,
+          "market_value": 28233424.45,
+          "weight_pct": 0.499289,
           "currency": "USD",
-          "implied_mark": 100.1045
+          "implied_mark": 100.0835
         },
         {
           "ticker": "CLGX",
@@ -1631,13 +1631,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 8.34961,
           "maturity_date": "2031-07-17",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B-/B2",
           "par_or_shares": 30462230.93,
-          "market_value": 28190205.44,
-          "weight_pct": 0.505691,
+          "market_value": 28215641.4,
+          "weight_pct": 0.499031,
           "currency": "USD",
-          "implied_mark": 92.5415
+          "implied_mark": 92.625
         },
         {
           "ticker": "EDEFIN",
@@ -1648,13 +1648,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 8.09961,
           "maturity_date": "2031-12-01",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B3",
           "par_or_shares": 26582209.4,
-          "market_value": 26629791.55,
-          "weight_pct": 0.4777,
+          "market_value": 26634310.53,
+          "weight_pct": 0.471065,
           "currency": "USD",
-          "implied_mark": 100.179
+          "implied_mark": 100.196
         },
         {
           "ticker": "CSCHLD",
@@ -1665,13 +1665,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 8.5,
           "maturity_date": "2027-04-15",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "CCC-/Caa2",
           "par_or_shares": 38930778.6779,
-          "market_value": 21119947.43,
-          "weight_pct": 0.388058,
+          "market_value": 21197808.99,
+          "weight_pct": 0.38406,
           "currency": "USD",
-          "implied_mark": 54.25
+          "implied_mark": 54.45
         },
         {
           "ticker": "IMPPAP",
@@ -1685,10 +1685,10 @@
           "next_call_date": null,
           "rating": "B/B3",
           "par_or_shares": 19738563.74,
-          "market_value": 18998367.6,
-          "weight_pct": 0.340798,
+          "market_value": 18955238.84,
+          "weight_pct": 0.335244,
           "currency": "USD",
-          "implied_mark": 96.25
+          "implied_mark": 96.0315
         },
         {
           "ticker": "HBGCN",
@@ -1699,13 +1699,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 7.25,
           "maturity_date": "2030-06-15",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B+/Ba3",
           "par_or_shares": 15900000.0,
-          "market_value": 16084535.4,
-          "weight_pct": 0.297996,
+          "market_value": 16086814.35,
+          "weight_pct": 0.293837,
           "currency": "USD",
-          "implied_mark": 101.1606
+          "implied_mark": 101.1749
         },
         {
           "ticker": "MEDIND",
@@ -1716,13 +1716,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 3.875,
           "maturity_date": "2029-04-01",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BBB-/Ba1",
           "par_or_shares": 17100000.0,
-          "market_value": 16363544.72,
-          "weight_pct": 0.295401,
+          "market_value": 16379544.51,
+          "weight_pct": 0.291498,
           "currency": "USD",
-          "implied_mark": 95.6932
+          "implied_mark": 95.7868
         },
         {
           "ticker": "BECN",
@@ -1732,14 +1732,14 @@
           "cusip": "07368RAN1",
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.09961,
-          "maturity_date": "2033-06-03",
-          "next_call_date": "2027-01-01",
+          "maturity_date": "2033-07-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB+/Ba2",
           "par_or_shares": 14830542.23,
-          "market_value": 14749419.16,
-          "weight_pct": 0.264541,
+          "market_value": 14756389.52,
+          "weight_pct": 0.260931,
           "currency": "USD",
-          "implied_mark": 99.453
+          "implied_mark": 99.5
         },
         {
           "ticker": "UNSEAM",
@@ -1753,10 +1753,10 @@
           "next_call_date": "2027-02-15",
           "rating": "B/B3",
           "par_or_shares": 13597000.0,
-          "market_value": 13657071.55,
-          "weight_pct": 0.250559,
+          "market_value": 13659546.2,
+          "weight_pct": 0.247076,
           "currency": "USD",
-          "implied_mark": 100.4418
+          "implied_mark": 100.46
         },
         {
           "ticker": "GWR",
@@ -1767,13 +1767,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 5.82457,
           "maturity_date": "2031-04-10",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB/Ba3",
           "par_or_shares": 12475740.0069,
-          "market_value": 12475802.39,
-          "weight_pct": 0.227831,
+          "market_value": 12475927.14,
+          "weight_pct": 0.22463,
           "currency": "USD",
-          "implied_mark": 100.0005
+          "implied_mark": 100.0015
         },
         {
           "ticker": "APPSYS",
@@ -1787,10 +1787,10 @@
           "next_call_date": "2024-08-23",
           "rating": "B-/WR",
           "par_or_shares": 11770410.768,
-          "market_value": 11694373.91,
-          "weight_pct": 0.215209,
+          "market_value": 11696845.7,
+          "weight_pct": 0.212236,
           "currency": "USD",
-          "implied_mark": 99.354
+          "implied_mark": 99.375
         },
         {
           "ticker": "ACRISU",
@@ -1801,13 +1801,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 7.5,
           "maturity_date": "2030-11-06",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B-/B2",
           "par_or_shares": 12833000.0,
-          "market_value": 11197366.14,
-          "weight_pct": 0.201587,
+          "market_value": 11266008.7,
+          "weight_pct": 0.199969,
           "currency": "USD",
-          "implied_mark": 87.2545
+          "implied_mark": 87.7894
         },
         {
           "ticker": "BCULC",
@@ -1818,13 +1818,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 3.875,
           "maturity_date": "2028-01-15",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BBB-/Ba1",
           "par_or_shares": 11000000.0,
-          "market_value": 10786829.9,
-          "weight_pct": 0.195042,
+          "market_value": 10785549.5,
+          "weight_pct": 0.192255,
           "currency": "USD",
-          "implied_mark": 98.0621
+          "implied_mark": 98.0504
         },
         {
           "ticker": "CONGNT",
@@ -1838,10 +1838,10 @@
           "next_call_date": "2026-08-04",
           "rating": "B/B3",
           "par_or_shares": 9974874.37,
-          "market_value": 9999811.56,
-          "weight_pct": 0.179367,
+          "market_value": 10024748.74,
+          "weight_pct": 0.177282,
           "currency": "USD",
-          "implied_mark": 100.25
+          "implied_mark": 100.5
         },
         {
           "ticker": "BCULC",
@@ -1852,13 +1852,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 6.125,
           "maturity_date": "2029-06-15",
-          "next_call_date": "2026-12-12",
+          "next_call_date": "2026-12-13",
           "rating": "BBB-/Ba1",
           "par_or_shares": 9000000.0,
-          "market_value": 8991681.3,
-          "weight_pct": 0.165806,
+          "market_value": 8991695.7,
+          "weight_pct": 0.163466,
           "currency": "USD",
-          "implied_mark": 99.9076
+          "implied_mark": 99.9077
         },
         {
           "ticker": "FOCS",
@@ -1872,10 +1872,10 @@
           "next_call_date": "2027-09-15",
           "rating": "B/B3",
           "par_or_shares": 9132000.0,
-          "market_value": 8975237.35,
-          "weight_pct": 0.16331,
+          "market_value": 8972598.2,
+          "weight_pct": 0.160961,
           "currency": "USD",
-          "implied_mark": 98.2834
+          "implied_mark": 98.2545
         },
         {
           "ticker": "JHG",
@@ -1886,11 +1886,11 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.82457,
           "maturity_date": "2033-06-30",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB/Ba1",
           "par_or_shares": 8500949.76,
           "market_value": 8543454.51,
-          "weight_pct": 0.155003,
+          "weight_pct": 0.152818,
           "currency": "USD",
           "implied_mark": 100.5
         },
@@ -1903,13 +1903,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.09961,
           "maturity_date": "2032-08-12",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B+/B1",
           "par_or_shares": 7719467.88,
-          "market_value": 7714180.04,
-          "weight_pct": 0.138395,
+          "market_value": 7713176.51,
+          "weight_pct": 0.136436,
           "currency": "USD",
-          "implied_mark": 99.9315
+          "implied_mark": 99.9185
         },
         {
           "ticker": "CREEPA",
@@ -1920,13 +1920,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.09961,
           "maturity_date": "2033-08-05",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B+/B1",
           "par_or_shares": 7248393.16,
-          "market_value": 7248393.16,
-          "weight_pct": 0.130015,
+          "market_value": 7257453.65,
+          "weight_pct": 0.128344,
           "currency": "USD",
-          "implied_mark": 100.0
+          "implied_mark": 100.125
         },
         {
           "ticker": "TIBX",
@@ -1940,10 +1940,10 @@
           "next_call_date": "2029-11-15",
           "rating": "B/B2",
           "par_or_shares": 7000000.0,
-          "market_value": 7052423.0,
-          "weight_pct": 0.127018,
+          "market_value": 7017415.65,
+          "weight_pct": 0.12462,
           "currency": "USD",
-          "implied_mark": 100.7489
+          "implied_mark": 100.2488
         },
         {
           "ticker": "POWSOL",
@@ -1954,13 +1954,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 6.59961,
           "maturity_date": "2030-05-06",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB-/B2",
           "par_or_shares": 6876584.72,
-          "market_value": 6885180.45,
-          "weight_pct": 0.123505,
+          "market_value": 6888618.74,
+          "weight_pct": 0.121828,
           "currency": "USD",
-          "implied_mark": 100.125
+          "implied_mark": 100.175
         },
         {
           "ticker": "OPALBD",
@@ -1974,10 +1974,10 @@
           "next_call_date": "2028-03-31",
           "rating": "B+/B1",
           "par_or_shares": 6225000.0,
-          "market_value": 6166973.66,
-          "weight_pct": 0.111828,
+          "market_value": 6168010.75,
+          "weight_pct": 0.110269,
           "currency": "USD",
-          "implied_mark": 99.0678
+          "implied_mark": 99.0845
         },
         {
           "ticker": "MEDIND",
@@ -1988,13 +1988,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 6.25,
           "maturity_date": "2029-04-01",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BBB-/Ba1",
           "par_or_shares": 6000000.0,
-          "market_value": 6018828.0,
-          "weight_pct": 0.10906,
+          "market_value": 6029532.0,
+          "weight_pct": 0.10771,
           "currency": "USD",
-          "implied_mark": 100.3138
+          "implied_mark": 100.4922
         },
         {
           "ticker": "SSNC",
@@ -2008,10 +2008,10 @@
           "next_call_date": "2027-06-01",
           "rating": "B+/B1",
           "par_or_shares": 5500000.0,
-          "market_value": 5489326.7,
-          "weight_pct": 0.09844,
+          "market_value": 5484949.03,
+          "weight_pct": 0.096974,
           "currency": "USD",
-          "implied_mark": 99.8059
+          "implied_mark": 99.7263
         },
         {
           "ticker": "ASCLER",
@@ -2022,13 +2022,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 7.09961,
           "maturity_date": "2028-12-11",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B-/B3",
           "par_or_shares": 5481439.5,
-          "market_value": 5444604.23,
-          "weight_pct": 0.097714,
+          "market_value": 5433476.9,
+          "weight_pct": 0.096159,
           "currency": "USD",
-          "implied_mark": 99.328
+          "implied_mark": 99.125
         },
         {
           "ticker": "NLSN",
@@ -2042,10 +2042,10 @@
           "next_call_date": "2027-11-15",
           "rating": "B/B3",
           "par_or_shares": 5000000.0,
-          "market_value": 5113245.0,
-          "weight_pct": 0.092125,
+          "market_value": 5107720.0,
+          "weight_pct": 0.090737,
           "currency": "USD",
-          "implied_mark": 102.2649
+          "implied_mark": 102.1544
         },
         {
           "ticker": "TDG",
@@ -2059,10 +2059,10 @@
           "next_call_date": "2029-09-30",
           "rating": "BB-/Ba3",
           "par_or_shares": 5000000.0,
-          "market_value": 5044733.75,
-          "weight_pct": 0.091526,
+          "market_value": 5039420.0,
+          "weight_pct": 0.090141,
           "currency": "USD",
-          "implied_mark": 100.8947
+          "implied_mark": 100.7884
         },
         {
           "ticker": "NOVHOL",
@@ -2073,13 +2073,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 6.875,
           "maturity_date": "2030-01-15",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B+/B2",
           "par_or_shares": 5000000.0,
-          "market_value": 4901663.5,
-          "weight_pct": 0.090231,
+          "market_value": 4896060.0,
+          "weight_pct": 0.08886,
           "currency": "USD",
-          "implied_mark": 98.0333
+          "implied_mark": 97.9212
         },
         {
           "ticker": "TDG",
@@ -2093,10 +2093,10 @@
           "next_call_date": "2027-09-15",
           "rating": "BB-/Ba3",
           "par_or_shares": 5000000.0,
-          "market_value": 4895503.5,
-          "weight_pct": 0.088933,
+          "market_value": 4890086.0,
+          "weight_pct": 0.087582,
           "currency": "USD",
-          "implied_mark": 97.9101
+          "implied_mark": 97.8017
         },
         {
           "ticker": "UNSEAM",
@@ -2107,13 +2107,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 4.625,
           "maturity_date": "2028-06-01",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B3",
           "par_or_shares": 5000000.0,
-          "market_value": 4904238.0,
-          "weight_pct": 0.087939,
+          "market_value": 4908627.7,
+          "weight_pct": 0.086772,
           "currency": "USD",
-          "implied_mark": 98.0848
+          "implied_mark": 98.1726
         },
         {
           "ticker": "ALIANT",
@@ -2127,10 +2127,27 @@
           "next_call_date": "2027-10-01",
           "rating": "B+/B2",
           "par_or_shares": 4811000.0,
-          "market_value": 4720138.49,
-          "weight_pct": 0.085586,
+          "market_value": 4726174.37,
+          "weight_pct": 0.084486,
           "currency": "USD",
-          "implied_mark": 98.1114
+          "implied_mark": 98.2368
+        },
+        {
+          "ticker": "CARRIX",
+          "name": "Carrix Inc",
+          "identifier": null,
+          "figi": null,
+          "cusip": "14456PAM6",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 6.07457,
+          "maturity_date": "2033-07-16",
+          "next_call_date": "2027-01-02",
+          "rating": "NR/Ba1",
+          "par_or_shares": 4568569.575,
+          "market_value": 4576427.52,
+          "weight_pct": 0.08192,
+          "currency": "USD",
+          "implied_mark": 100.172
         },
         {
           "ticker": "SKYD",
@@ -2144,10 +2161,10 @@
           "next_call_date": "2031-09-15",
           "rating": "BBB-/Ba1",
           "par_or_shares": 4608000.0,
-          "market_value": 4567051.05,
-          "weight_pct": 0.082817,
+          "market_value": 4570488.25,
+          "weight_pct": 0.081711,
           "currency": "USD",
-          "implied_mark": 99.1114
+          "implied_mark": 99.1859
         },
         {
           "ticker": "UNSEAM",
@@ -2158,13 +2175,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 4.625,
           "maturity_date": "2028-06-01",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B3",
           "par_or_shares": 4300000.0,
-          "market_value": 4215160.14,
-          "weight_pct": 0.075583,
+          "market_value": 4216691.8,
+          "weight_pct": 0.07454,
           "currency": "USD",
-          "implied_mark": 98.027
+          "implied_mark": 98.0626
         },
         {
           "ticker": "TDG",
@@ -2178,10 +2195,10 @@
           "next_call_date": "2027-03-01",
           "rating": "BB-/Ba3",
           "par_or_shares": 4000000.0,
-          "market_value": 4017524.0,
-          "weight_pct": 0.073241,
+          "market_value": 4017292.0,
+          "weight_pct": 0.072204,
           "currency": "USD",
-          "implied_mark": 100.4381
+          "implied_mark": 100.4323
         },
         {
           "ticker": "SKYD",
@@ -2195,44 +2212,10 @@
           "next_call_date": "2036-07-15",
           "rating": "BBB-/Ba1",
           "par_or_shares": 3225000.0,
-          "market_value": 3171488.45,
-          "weight_pct": 0.057595,
+          "market_value": 3156562.76,
+          "weight_pct": 0.056522,
           "currency": "USD",
-          "implied_mark": 98.3407
-        },
-        {
-          "ticker": "RCM",
-          "name": "Raven Acquisition Holdings LLC",
-          "identifier": null,
-          "figi": null,
-          "cusip": "75420NAA1",
-          "security_type": "Corporate Bond",
-          "coupon_pct": 6.875,
-          "maturity_date": "2031-11-15",
-          "next_call_date": "2027-11-15",
-          "rating": "B/B2",
-          "par_or_shares": 3145000.0,
-          "market_value": 3021649.64,
-          "weight_pct": 0.05436,
-          "currency": "USD",
-          "implied_mark": 96.0779
-        },
-        {
-          "ticker": "NLSN",
-          "name": "Neptune Bidco US Inc",
-          "identifier": null,
-          "figi": null,
-          "cusip": "640695AE2",
-          "security_type": "Corporate Bond",
-          "coupon_pct": 10.5,
-          "maturity_date": "2033-12-01",
-          "next_call_date": "2029-12-01",
-          "rating": "B/B3",
-          "par_or_shares": 3000000.0,
-          "market_value": 3022863.57,
-          "weight_pct": 0.054236,
-          "currency": "USD",
-          "implied_mark": 100.7621
+          "implied_mark": 97.8779
         },
         {
           "ticker": "GWR",
@@ -2246,10 +2229,44 @@
           "next_call_date": "2027-04-15",
           "rating": "BB/Ba3",
           "par_or_shares": 3000000.0,
-          "market_value": 2995185.3,
-          "weight_pct": 0.054149,
+          "market_value": 2994618.3,
+          "weight_pct": 0.053375,
           "currency": "USD",
-          "implied_mark": 99.8395
+          "implied_mark": 99.8206
+        },
+        {
+          "ticker": "RCM",
+          "name": "Raven Acquisition Holdings LLC",
+          "identifier": null,
+          "figi": null,
+          "cusip": "75420NAA1",
+          "security_type": "Corporate Bond",
+          "coupon_pct": 6.875,
+          "maturity_date": "2031-11-15",
+          "next_call_date": "2027-11-15",
+          "rating": "B/B2",
+          "par_or_shares": 3145000.0,
+          "market_value": 3009071.84,
+          "weight_pct": 0.053372,
+          "currency": "USD",
+          "implied_mark": 95.678
+        },
+        {
+          "ticker": "NLSN",
+          "name": "Neptune Bidco US Inc",
+          "identifier": null,
+          "figi": null,
+          "cusip": "640695AE2",
+          "security_type": "Corporate Bond",
+          "coupon_pct": 10.5,
+          "maturity_date": "2033-12-01",
+          "next_call_date": "2029-12-01",
+          "rating": "B/B3",
+          "par_or_shares": 3000000.0,
+          "market_value": 3014544.0,
+          "weight_pct": 0.05333,
+          "currency": "USD",
+          "implied_mark": 100.4848
         },
         {
           "ticker": "BCULC",
@@ -2260,13 +2277,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 5.625,
           "maturity_date": "2029-09-15",
-          "next_call_date": "2026-12-12",
+          "next_call_date": "2026-12-13",
           "rating": "BBB-/Ba1",
           "par_or_shares": 3000000.0,
-          "market_value": 2968830.0,
-          "weight_pct": 0.053881,
+          "market_value": 2964983.7,
+          "weight_pct": 0.053052,
           "currency": "USD",
-          "implied_mark": 98.961
+          "implied_mark": 98.8328
         },
         {
           "ticker": "ACRISU",
@@ -2277,13 +2294,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 4.25,
           "maturity_date": "2029-02-15",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B-/B2",
           "par_or_shares": 3282000.0,
-          "market_value": 2940669.54,
-          "weight_pct": 0.053463,
+          "market_value": 2942849.94,
+          "weight_pct": 0.052745,
           "currency": "USD",
-          "implied_mark": 89.5999
+          "implied_mark": 89.6664
         },
         {
           "ticker": "BCULC",
@@ -2294,13 +2311,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 4.0,
           "maturity_date": "2030-10-15",
-          "next_call_date": "2026-12-12",
+          "next_call_date": "2026-12-13",
           "rating": "BB-/B1",
           "par_or_shares": 3000000.0,
-          "market_value": 2786645.4,
-          "weight_pct": 0.050244,
+          "market_value": 2789112.3,
+          "weight_pct": 0.049576,
           "currency": "USD",
-          "implied_mark": 92.8882
+          "implied_mark": 92.9704
         },
         {
           "ticker": "POWSOL",
@@ -2314,10 +2331,10 @@
           "next_call_date": "2027-02-15",
           "rating": "BB-/B2",
           "par_or_shares": 2430000.0,
-          "market_value": 2461760.1,
-          "weight_pct": 0.04501,
+          "market_value": 2462112.45,
+          "weight_pct": 0.044381,
           "currency": "USD",
-          "implied_mark": 101.307
+          "implied_mark": 101.3215
         },
         {
           "ticker": "UNSEAM",
@@ -2331,10 +2348,10 @@
           "next_call_date": "2027-06-15",
           "rating": "B/B3",
           "par_or_shares": 2406000.0,
-          "market_value": 2376852.27,
-          "weight_pct": 0.043994,
+          "market_value": 2374705.16,
+          "weight_pct": 0.043336,
           "currency": "USD",
-          "implied_mark": 98.7885
+          "implied_mark": 98.6993
         },
         {
           "ticker": "THYELE",
@@ -2345,13 +2362,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 5.25,
           "maturity_date": "2027-07-15",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B/B1",
           "par_or_shares": 2199348.0,
-          "market_value": 2190313.3,
-          "weight_pct": 0.040058,
+          "market_value": 2192796.8,
+          "weight_pct": 0.039535,
           "currency": "USD",
-          "implied_mark": 99.5892
+          "implied_mark": 99.7021
         },
         {
           "ticker": "TIBX",
@@ -2362,13 +2379,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 9.0,
           "maturity_date": "2029-09-30",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "B-/Caa1",
           "par_or_shares": 2031000.0,
-          "market_value": 2063949.62,
-          "weight_pct": 0.037586,
+          "market_value": 2060681.03,
+          "weight_pct": 0.037001,
           "currency": "USD",
-          "implied_mark": 101.6223
+          "implied_mark": 101.4614
         },
         {
           "ticker": "MEDIND",
@@ -2379,13 +2396,13 @@
           "security_type": "Floating Rate Note",
           "coupon_pct": 5.59961,
           "maturity_date": "2033-05-16",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BBB-/Ba1",
           "par_or_shares": 2058757.7543,
-          "market_value": 2053909.38,
-          "weight_pct": 0.036881,
+          "market_value": 2053806.45,
+          "weight_pct": 0.036339,
           "currency": "USD",
-          "implied_mark": 99.7645
+          "implied_mark": 99.7595
         },
         {
           "ticker": "TDG",
@@ -2399,10 +2416,10 @@
           "next_call_date": "2028-08-31",
           "rating": "BB-/Ba3",
           "par_or_shares": 2000000.0,
-          "market_value": 1975174.8,
-          "weight_pct": 0.036169,
+          "market_value": 1974951.6,
+          "weight_pct": 0.035655,
           "currency": "USD",
-          "implied_mark": 98.7587
+          "implied_mark": 98.7476
         },
         {
           "ticker": "EA",
@@ -2416,10 +2433,10 @@
           "next_call_date": "2029-07-01",
           "rating": "BB/Ba3",
           "par_or_shares": 1752000.0,
-          "market_value": 1760563.25,
-          "weight_pct": 0.033045,
+          "market_value": 1759249.78,
+          "weight_pct": 0.032556,
           "currency": "USD",
-          "implied_mark": 100.4888
+          "implied_mark": 100.4138
         },
         {
           "ticker": "TIBX",
@@ -2433,10 +2450,10 @@
           "next_call_date": "2027-06-30",
           "rating": "B/B2",
           "par_or_shares": 1658000.0,
-          "market_value": 1600356.79,
-          "weight_pct": 0.029741,
+          "market_value": 1589135.8,
+          "weight_pct": 0.029125,
           "currency": "USD",
-          "implied_mark": 96.5233
+          "implied_mark": 95.8466
         },
         {
           "ticker": "CDK",
@@ -2447,30 +2464,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 7.25,
           "maturity_date": "2029-06-15",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "CCC/Caa2",
           "par_or_shares": 2500000.0,
-          "market_value": 1350000.0,
-          "weight_pct": 0.025719,
+          "market_value": 1306250.0,
+          "weight_pct": 0.024587,
           "currency": "USD",
-          "implied_mark": 54.0
-        },
-        {
-          "ticker": "CARRIX",
-          "name": "Carrix Inc",
-          "identifier": null,
-          "figi": null,
-          "cusip": "14456PAM6",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 6.07457,
-          "maturity_date": "2033-07-16",
-          "next_call_date": "2027-01-01",
-          "rating": "NR/Ba1",
-          "par_or_shares": 1235236.2417,
-          "market_value": 1237163.21,
-          "weight_pct": 0.023241,
-          "currency": "USD",
-          "implied_mark": 100.156
+          "implied_mark": 52.25
         },
         {
           "ticker": "TIBX",
@@ -2484,10 +2484,10 @@
           "next_call_date": "2028-08-15",
           "rating": "B/B2",
           "par_or_shares": 1383000.0,
-          "market_value": 1229965.1,
-          "weight_pct": 0.02254,
+          "market_value": 1220628.55,
+          "weight_pct": 0.022058,
           "currency": "USD",
-          "implied_mark": 88.9346
+          "implied_mark": 88.2595
         },
         {
           "ticker": "CSCHLD",
@@ -2498,13 +2498,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 6.5,
           "maturity_date": "2029-02-01",
-          "next_call_date": "2026-12-12",
+          "next_call_date": "2026-12-13",
           "rating": "CCC-/Caa2",
           "par_or_shares": 2000000.0,
-          "market_value": 996934.4,
-          "weight_pct": 0.018657,
+          "market_value": 995174.8,
+          "weight_pct": 0.018366,
           "currency": "USD",
-          "implied_mark": 49.8467
+          "implied_mark": 49.7587
         },
         {
           "ticker": "ALIANT",
@@ -2518,10 +2518,10 @@
           "next_call_date": "2027-01-15",
           "rating": "B+/B2",
           "par_or_shares": 1000000.0,
-          "market_value": 1000207.2,
-          "weight_pct": 0.018412,
+          "market_value": 1001687.94,
+          "weight_pct": 0.018178,
           "currency": "USD",
-          "implied_mark": 100.0207
+          "implied_mark": 100.1688
         },
         {
           "ticker": "FOCS",
@@ -2535,10 +2535,10 @@
           "next_call_date": "2028-09-15",
           "rating": "B/B3",
           "par_or_shares": 1000000.0,
-          "market_value": 1001144.0,
-          "weight_pct": 0.018354,
+          "market_value": 1003499.0,
+          "weight_pct": 0.018137,
           "currency": "USD",
-          "implied_mark": 100.1144
+          "implied_mark": 100.3499
         },
         {
           "ticker": "TKO",
@@ -2552,10 +2552,10 @@
           "next_call_date": "2028-11-15",
           "rating": "BB/Ba1",
           "par_or_shares": 1000000.0,
-          "market_value": 1010656.86,
-          "weight_pct": 0.018182,
+          "market_value": 1011437.0,
+          "weight_pct": 0.017939,
           "currency": "USD",
-          "implied_mark": 101.0657
+          "implied_mark": 101.1437
         },
         {
           "ticker": "MORTON",
@@ -2569,10 +2569,10 @@
           "next_call_date": "2028-08-15",
           "rating": "B/B3",
           "par_or_shares": 1000000.0,
-          "market_value": 982849.5,
-          "weight_pct": 0.017981,
+          "market_value": 984251.6,
+          "weight_pct": 0.017752,
           "currency": "USD",
-          "implied_mark": 98.285
+          "implied_mark": 98.4252
         },
         {
           "ticker": "BELRON",
@@ -2583,13 +2583,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 5.75,
           "maturity_date": "2029-10-15",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "BB-/Ba3",
           "par_or_shares": 1000000.0,
-          "market_value": 993213.0,
-          "weight_pct": 0.017947,
+          "market_value": 994595.9,
+          "weight_pct": 0.017718,
           "currency": "USD",
-          "implied_mark": 99.3213
+          "implied_mark": 99.4596
         },
         {
           "ticker": "BCULC",
@@ -2600,13 +2600,30 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 3.5,
           "maturity_date": "2029-02-15",
-          "next_call_date": "2026-12-12",
+          "next_call_date": "2026-12-13",
           "rating": "BBB-/Ba1",
           "par_or_shares": 1000000.0,
-          "market_value": 952642.0,
-          "weight_pct": 0.017265,
+          "market_value": 952998.7,
+          "weight_pct": 0.017027,
           "currency": "USD",
-          "implied_mark": 95.2642
+          "implied_mark": 95.2999
+        },
+        {
+          "ticker": "CARRIX",
+          "name": "Carrix Inc",
+          "identifier": null,
+          "figi": null,
+          "cusip": "14456PAN4",
+          "security_type": "Floating Rate Note",
+          "coupon_pct": 1.451921,
+          "maturity_date": "2033-07-27",
+          "next_call_date": "2027-01-02",
+          "rating": "NR/Ba1",
+          "par_or_shares": 913713.915,
+          "market_value": 915285.5,
+          "weight_pct": 0.016174,
+          "currency": "USD",
+          "implied_mark": 100.172
         },
         {
           "ticker": "CDK",
@@ -2617,13 +2634,13 @@
           "security_type": "Corporate Bond",
           "coupon_pct": 8.0,
           "maturity_date": "2029-06-15",
-          "next_call_date": "2027-01-01",
+          "next_call_date": "2027-01-02",
           "rating": "CCC/Caa2",
           "par_or_shares": 1500000.0,
-          "market_value": 810000.0,
-          "weight_pct": 0.015526,
+          "market_value": 783750.0,
+          "weight_pct": 0.014846,
           "currency": "USD",
-          "implied_mark": 54.0
+          "implied_mark": 52.25
         },
         {
           "ticker": "QUIKHO",
@@ -2637,10 +2654,10 @@
           "next_call_date": "2028-03-01",
           "rating": "BB/Ba3",
           "par_or_shares": 810000.0,
-          "market_value": 803443.29,
-          "weight_pct": 0.014641,
+          "market_value": 803554.1,
+          "weight_pct": 0.014436,
           "currency": "USD",
-          "implied_mark": 99.1905
+          "implied_mark": 99.2042
         },
         {
           "ticker": "CZR",
@@ -2654,10 +2671,10 @@
           "next_call_date": "2027-02-15",
           "rating": "BB-/B1",
           "par_or_shares": 859000.0,
-          "market_value": 797122.92,
-          "weight_pct": 0.014589,
+          "market_value": 796946.23,
+          "weight_pct": 0.01438,
           "currency": "USD",
-          "implied_mark": 92.7966
+          "implied_mark": 92.776
         },
         {
           "ticker": "PATPOW",
@@ -2667,14 +2684,14 @@
           "cusip": "70320UAB5",
           "security_type": "Floating Rate Note",
           "coupon_pct": 5.9569,
-          "maturity_date": "2033-06-22",
-          "next_call_date": "2027-01-01",
+          "maturity_date": "2033-11-25",
+          "next_call_date": "2027-01-02",
           "rating": "BB/Ba2",
           "par_or_shares": 792241.32,
-          "market_value": 790839.05,
-          "weight_pct": 0.014177,
+          "market_value": 790755.87,
+          "weight_pct": 0.013973,
           "currency": "USD",
-          "implied_mark": 99.823
+          "implied_mark": 99.8125
         },
         {
           "ticker": "NOVHOL",
@@ -2688,10 +2705,10 @@
           "next_call_date": "2028-04-15",
           "rating": "B+/B2",
           "par_or_shares": 738000.0,
-          "market_value": 709802.27,
-          "weight_pct": 0.012844,
+          "market_value": 710392.6,
+          "weight_pct": 0.012674,
           "currency": "USD",
-          "implied_mark": 96.1792
+          "implied_mark": 96.2592
         },
         {
           "ticker": "NOVHOL",
@@ -2705,10 +2722,10 @@
           "next_call_date": "2028-10-15",
           "rating": "B+/B2",
           "par_or_shares": 701000.0,
-          "market_value": 702575.85,
-          "weight_pct": 0.012802,
+          "market_value": 703391.81,
+          "weight_pct": 0.012636,
           "currency": "USD",
-          "implied_mark": 100.2248
+          "implied_mark": 100.3412
         },
         {
           "ticker": "ACRISU",
@@ -2722,10 +2739,10 @@
           "next_call_date": "2028-07-01",
           "rating": "B-/B2",
           "par_or_shares": 685000.0,
-          "market_value": 539612.52,
-          "weight_pct": 0.010022,
+          "market_value": 546122.83,
+          "weight_pct": 0.009997,
           "currency": "USD",
-          "implied_mark": 78.7756
+          "implied_mark": 79.726
         },
         {
           "ticker": "ADVGRO",
@@ -2739,27 +2756,10 @@
           "next_call_date": "2028-08-01",
           "rating": "B/B1",
           "par_or_shares": 500000.0,
-          "market_value": 489386.45,
-          "weight_pct": 0.008977,
+          "market_value": 489309.1,
+          "weight_pct": 0.008849,
           "currency": "USD",
-          "implied_mark": 97.8773
-        },
-        {
-          "ticker": "CARRIX",
-          "name": "Carrix Inc",
-          "identifier": null,
-          "figi": null,
-          "cusip": "14456PAN4",
-          "security_type": "Floating Rate Note",
-          "coupon_pct": 1.451921,
-          "maturity_date": "2033-07-27",
-          "next_call_date": "2027-01-01",
-          "rating": "NR/Ba1",
-          "par_or_shares": 247047.2483,
-          "market_value": 247432.64,
-          "weight_pct": 0.004436,
-          "currency": "USD",
-          "implied_mark": 100.156
+          "implied_mark": 97.8618
         },
         {
           "ticker": "SKYD",
@@ -2773,10 +2773,10 @@
           "next_call_date": "2029-09-05",
           "rating": "BBB-/Ba1",
           "par_or_shares": 232000.0,
-          "market_value": 232238.04,
-          "weight_pct": 0.004207,
+          "market_value": 232395.79,
+          "weight_pct": 0.004151,
           "currency": "USD",
-          "implied_mark": 100.1026
+          "implied_mark": 100.1706
         },
         {
           "ticker": "EUR",
@@ -2790,10 +2790,10 @@
           "next_call_date": null,
           "rating": "NR/NR",
           "par_or_shares": 78247.57,
-          "market_value": 84941.7,
-          "weight_pct": 0.001523,
+          "market_value": 84703.04,
+          "weight_pct": 0.001497,
           "currency": "USD",
-          "implied_mark": 108.5551
+          "implied_mark": 108.2501
         },
         {
           "ticker": "USD",
@@ -2806,9 +2806,9 @@
           "maturity_date": null,
           "next_call_date": null,
           "rating": "NR/NR",
-          "par_or_shares": -11591437.1,
-          "market_value": -11591437.1,
-          "weight_pct": -0.207794,
+          "par_or_shares": -31381353.89,
+          "market_value": -31381353.89,
+          "weight_pct": -0.554525,
           "currency": "USD",
           "implied_mark": null
         },
@@ -2824,7 +2824,7 @@
           "next_call_date": null,
           "rating": "NR/NR",
           "par_or_shares": 0.0,
-          "market_value": 29262056.45,
+          "market_value": 30319467.11,
           "weight_pct": null,
           "currency": "USD",
           "implied_mark": null
@@ -15145,6 +15145,15 @@
       "total_weight_pct": 100.000002,
       "sha256": "38ceb9707bbce4bd235f7e882185e44d55116a6205f8dd1c2abe06d165ff1b6d",
       "snapshot_path": "data/loan-etf-holdings/2026-12-02/srln.json"
+    },
+    {
+      "ticker": "BKLN",
+      "as_of": "2026-12-03",
+      "row_count": 164,
+      "total_market_value": 5659139572.91,
+      "total_weight_pct": 100.000001,
+      "sha256": "9f0aaa551574b2fbc9694df4b2070ba0d4d4e85ab7771bda866064ea7afe8057",
+      "snapshot_path": "data/loan-etf-holdings/2026-12-03/bkln.json"
     },
     {
       "ticker": "SRLN",
